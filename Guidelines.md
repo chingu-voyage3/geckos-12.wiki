@@ -13,5 +13,5 @@ Scroll down to the latest comment.
 - [Sass](https://sass-guidelin.es/#the-7-1-pattern)
 - [Setting up sass with create-react-app](https://github.com/facebookincubator/create-react-app/blob/master/packages/react-scripts/template/README.md#adding-a-css-preprocessor-sass-less-etc)
 
-Note: I think this means that all styling is made in global scope. We need to pay close attention how we name things to avoid conflicts.
+Note: I think this means that all the styling is made in global scope. We need to pay close attention how we name things to avoid conflicts.
 
