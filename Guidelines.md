@@ -15,3 +15,4 @@ Scroll down to the latest comment.
 
 Note: I think this means that all the styling is made in global scope. We need to pay close attention how we name things to avoid conflicts.
 
+We will use CSS Grid and Flexbox for layout.
